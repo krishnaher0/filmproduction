@@ -1,0 +1,18 @@
+<template>
+    <div class="container">
+
+        <h2>Register</h2>
+
+        <lightning-input label="Name" onchange={handleName}></lightning-input>
+
+        <lightning-input label="Email" type="email" onchange={handleEmail}></lightning-input>
+
+        <lightning-input
+    label="Password"
+    type="password"
+    onchange={handlePassword}>
+    </lightning-input>
+        <lightning-button label="Register" onclick={handleRegister}></lightning-button>
+
+    </div>
+</template>

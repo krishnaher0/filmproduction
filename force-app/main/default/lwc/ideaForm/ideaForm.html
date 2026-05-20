@@ -1,0 +1,41 @@
+<template>
+
+    <div class="form-box">
+
+        <h2>Idea Collaboration Form</h2>
+
+        <lightning-input
+            label="Idea Title"
+            onchange={handleTitle}>
+        </lightning-input>
+
+        <lightning-textarea
+            label="Synopsis"
+            onchange={handleSynopsis}>
+        </lightning-textarea>
+
+        <lightning-combobox
+            label="Genre"
+            options={genreOptions}
+            onchange={handleGenre}>
+        </lightning-combobox>
+
+        <lightning-input
+            type="number"
+            label="Estimated Budget"
+            onchange={handleBudget}>
+        </lightning-input>
+
+        <lightning-file-upload
+            label="Pitch Deck"
+            record-id={dummyRecordId}>
+        </lightning-file-upload>
+
+        <lightning-button
+            label="Submit Idea"
+            onclick={submitIdea}>
+        </lightning-button>
+
+    </div>
+
+</template>

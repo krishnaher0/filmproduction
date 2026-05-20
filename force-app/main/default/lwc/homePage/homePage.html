@@ -1,0 +1,31 @@
+<template>
+
+    <div class="container">
+
+        <h1>Talent Portal</h1>
+
+        <div class="button-section">
+
+            <lightning-button
+                label="Idea Collaboration"
+                onclick={showIdeaForm}>
+            </lightning-button>
+
+            <lightning-button
+                label="Apply Audition"
+                onclick={showAuditionForm}>
+            </lightning-button>
+
+        </div>
+
+        <template if:true={isIdeaVisible}>
+            <c-idea-form></c-idea-form>
+        </template>
+
+        <template if:true={isAuditionVisible}>
+            <c-audition-form></c-audition-form>
+        </template>
+
+    </div>
+
+</template>

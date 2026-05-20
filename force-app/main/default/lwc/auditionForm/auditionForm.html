@@ -1,0 +1,35 @@
+<template>
+
+    <div class="form-box">
+
+        <h2>Audition Application</h2>
+
+        <lightning-input
+            label="Full Name"
+            onchange={handleName}>
+        </lightning-input>
+
+        <lightning-input
+            type="email"
+            label="Email"
+            onchange={handleEmail}>
+        </lightning-input>
+
+        <lightning-input
+            label="Role Applying For"
+            onchange={handleRole}>
+        </lightning-input>
+
+        <lightning-file-upload
+            label="Portfolio Upload"
+            record-id={dummyRecordId}>
+        </lightning-file-upload>
+
+        <lightning-button
+            label="Apply"
+            onclick={submitAudition}>
+        </lightning-button>
+
+    </div>
+
+</template>
